@@ -13,6 +13,7 @@
   <table>
     <tr>
       <td width="60%">
+        🧩 Open-source contributor to <a href="https://github.com/mui/mui-x"><strong>MUI X</strong></a>, with <a href="https://github.com/mui/mui-x/pulls?q=is%3Apr+author%3AAnexus5919+is%3Amerged"><strong>40+ merged PRs</strong></a><br/><br/>
         🔭 I'm currently working on <strong>full-stack projects</strong> and exploring <strong>LLMs and OS development</strong><br/><br/>
         🌱 Actively learning <strong>Data Structures & Algorithms</strong>, <strong>App Development</strong>, and <strong>LLM building</strong><br/><br/>
         🌍 Based in: <strong>Mumbai, India</strong><br/><br/>
@@ -26,6 +27,24 @@
   </table>
 
 </div>
+
+---
+
+### 🧩 Open Source
+
+I contribute mainly to **[MUI X](https://github.com/mui/mui-x)**, a suite of advanced React components. I have **[40+ merged pull requests](https://github.com/mui/mui-x/pulls?q=is%3Apr+author%3AAnexus5919+is%3Amerged)** there since April 2026, across the Scheduler, Data Grid, Pickers, Charts, Tree View and Chat.
+
+**Selected work in MUI X**
+
+| Area | Contribution | PR |
+| :--- | :--- | :--- |
+| Data Grid | Fixed a memory leak that kept unmounted grids in memory | [#24474](https://github.com/mui/mui-x/pull/24474) |
+| Data Grid | Stopped cell editing from restoring a deleted row | [#22958](https://github.com/mui/mui-x/pull/22958) |
+| Pickers | Corrected month lengths in the Hijri calendar adapter | [#22774](https://github.com/mui/mui-x/pull/22774) |
+| Scheduler | Completed ARIA grid semantics for the calendar and timeline | [#22266](https://github.com/mui/mui-x/pull/22266) |
+| Scheduler | Added an option to show overnight events in the time grid | [#23749](https://github.com/mui/mui-x/pull/23749) |
+
+**Also merged in:** [Jenkins](https://github.com/jenkinsci/jenkins/pulls?q=is%3Apr+author%3AAnexus5919+is%3Amerged) · [Accord Project](https://github.com/search?q=is%3Apr+author%3AAnexus5919+is%3Amerged+org%3Aaccordproject&type=pullrequests) · [AFFiNE](https://github.com/toeverything/AFFiNE/pulls?q=is%3Apr+author%3AAnexus5919+is%3Amerged) · [Medusa](https://github.com/medusajs/medusa/pulls?q=is%3Apr+author%3AAnexus5919+is%3Amerged) · [Music Blocks](https://github.com/sugarlabs/musicblocks/pulls?q=is%3Apr+author%3AAnexus5919+is%3Amerged)
 
 ---
 
@@ -69,7 +88,7 @@
     <td><img src="https://reactnative.dev/img/header_logo.svg" width="40" height="40" alt="React Native" title="React Native" /></td>
     <td><img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="40" height="40" alt="Tailwind CSS" title="Tailwind CSS" /></td>
     <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/threejs/threejs-original.svg" width="40" height="40" alt="Three.js" title="Three.js" /></td>
-    <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/framermotion/framermotion-original.svg" width="40" height="40" alt="Framer Motion" title="Framer Motion" /></td>
+    <td><img src="https://cdn.jsdelivr.net/npm/devicon@2.17.0/icons/framermotion/framermotion-original.svg" width="40" height="40" alt="Framer Motion" title="Framer Motion" /></td>
     <td><img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" width="40" height="40" alt="Vite" title="Vite" /></td>
   </tr>
 </table>
@@ -150,9 +169,8 @@
 - 💡 I love turning ideas into reality through code
 - 🤖 Building with purpose -- from useful tools to creative web experiences
 - 🧠 Constantly seeking to grow as a <strong>developer</strong> and <strong>problem-solver</strong>
-- 🌍 Open-source contributor -- actively contributing to projects like **musicblocks**, **medusa**, and **apidash**
+- 🌍 Open-source contributor, focused on correctness, accessibility and localization in **MUI X**
 
 ---
 
 > _"Code is like humor. When you have to explain it, it's bad." -- Cory House_
-
