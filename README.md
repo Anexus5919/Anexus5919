@@ -156,14 +156,6 @@ I contribute mainly to **[MUI X](https://github.com/mui/mui-x)**, a suite of adv
 
 ---
 
-### 📈 Recent Activity
-
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Anexus5919&theme=tokyo-night&hide_border=true&area=true" alt="Activity Graph" />
-</div>
-
----
-
 ### 🚀 A Bit More About Me
 
 - 💡 I love turning ideas into reality through code
